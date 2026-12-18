@@ -1,6 +1,6 @@
 /* Factory skeleton service worker: offline-first shell caching.
    Caches the shell on install; every same-origin GET is cached on first fetch (cache-first). */
-const CACHE = 'sleeplog-v1';
+const CACHE = 'sleeplog-v2';
 const ASSETS = [
   './',
   './index.html',
