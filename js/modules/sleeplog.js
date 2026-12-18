@@ -164,7 +164,7 @@ export function makeSleeplog(config, ctx) {
         '<div class="item"><b>' + esc(e.dateISO) + '</b> <span class="muted small">' + esc(e.bedTime) + ' - ' + esc(e.wakeTime) + ' (' + hoursBetween(e.bedTime, e.wakeTime) + 'h, quality ' + esc(e.quality) + '/5)' + (e.note ? ' - ' + esc(e.note) : '') + '</span>' +
         '<span class="grow"></span><button class="ghost" data-del="' + esc(e.id) + '">Delete</button></div>').join('');
       box.querySelectorAll('[data-del]').forEach((b) => {
-        b.addEventListener('click', async () => { await api.removeSleep(b.dataset.del); await render(el); });
+        b.addEventListener('click', async () => { await api.removeSleep(Number(b.dataset.del)); await render(el); });
       });
     }
     async function renderStats() {
