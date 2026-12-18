@@ -1,0 +1,52 @@
+{
+  "name": "SleepLog",
+  "shortName": "SleepLog",
+  "tagline": "Local-first sleep journal with AI pattern insights",
+  "description": "Log your own sleep schedule and how you felt, in one local place: bed time, wake time, quality and notes. See your average sleep window and quality trend, and bring your own Gemini key for AI insights built from your own records. All data stays on your device. No servers, no accounts, no telemetry.",
+  "theme": "#3730a3",
+  "category": "Productivity",
+  "price": 12.99,
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "card",
+  "free": { "text": "Log unlimited sleep entries and see your average and trend, plus up to ~20 AI insights per month", "aiLimit": "up to ~20 AI insights per month" },
+  "pro": { "text": "Everything in Free, unlimited AI insights and CSV export of your sleep journal", "price": "$12.99 once" },
+  "features": [
+    "Sleep entries with bed time, wake time, quality and notes",
+    "Automatic sleep duration and average over 7 and 30 days",
+    "Quality trend and average quality",
+    "AI insights from your own sleep journal (bring your own Gemini key)",
+    "CSV export of your journal (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB); nothing is uploaded" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini - we are not in the middle" },
+    { "label": "Export", "value": "CSV export of your journal (Pro)" },
+    { "label": "Price", "value": "$12.99 one-time (Pro); Free tier with soft limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "SleepLog vs sleep-tracking subscriptions",
+    "headers": ["SleepLog", "Sleep-tracking subscriptions"],
+    "rows": [
+      ["$12.99 once", "$4-10/month"],
+      ["Manual journal on your device", "Cloud account + device required"],
+      ["AI insights with your own key", "AI bundled in the subscription"]
+    ]
+  },
+  "faq": [
+    { "q": "Where is my sleep data stored?", "a": "On your device in IndexedDB. Nothing is uploaded, and the app works offline." },
+    { "q": "How do the AI insights work?", "a": "They use a bring-your-own-key model. Your recent sleep records are sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request." },
+    { "q": "Is this medical advice?", "a": "No. SleepLog is a sleep journaling and habit tracking tool. It is not a medical device, does not diagnose, treat, or cure any condition, and its AI insights are informational only. They are not medical advice. If you have concerns about your sleep or health, talk to your doctor." },
+    { "q": "Is there a free version?", "a": "Yes - unlimited manual entries and averages are free, plus up to ~20 AI insights per month. Pro removes the AI limit and adds CSV export." },
+    { "q": "How much is Pro?", "a": "$12.99 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + a fully on-device sleep journal + AI insights from your own records, with no device or account required.",
+  "keywords": ["sleep log", "sleep journal", "sleep schedule", "bed time", "wake time", "sleep quality", "sleep habits", "local", "offline", "privacy", "ai sleep insights"],
+  "jsonldType": "SoftwareApplication",
+  "social": "SleepLog: log your own sleep schedule and quality locally, with AI insights from your records, $12.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
