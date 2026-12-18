@@ -126,6 +126,7 @@ export function makeSleeplog(config, ctx) {
 
   /* ---------- UI ---------- */
   async function render(el) {
+    const api = el.__api;
     const monthLeft = aiLimit.remaining();
     const today = todayISO();
     el.innerHTML =
