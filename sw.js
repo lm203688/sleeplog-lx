@@ -1,13 +1,22 @@
 /* Factory skeleton service worker: offline-first shell caching.
    Caches the shell on install; every same-origin GET is cached on first fetch (cache-first). */
-const CACHE = 'sleeplog-v2';
+const CACHE = 'sleeplog-v3';
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/base.css',
   './css/themes.css',
-  './js/boot.js'
+  './js/boot.js',
+  './js/modules/db.js',
+  './js/modules/gemini-extract.js',
+  './js/modules/settings.js',
+  './js/modules/limit.js',
+  './js/modules/sleeplog.js',
+  './js/modules/pro.js',
+  './icons/icon-44.svg',
+  './icons/icon-192.svg',
+  './icons/icon-512.svg'
 ];
 
 self.addEventListener('install', (e) => {

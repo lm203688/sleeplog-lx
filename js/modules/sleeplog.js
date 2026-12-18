@@ -111,6 +111,7 @@ export function makeSleeplog(config, ctx) {
 
   /* ---------- CSV export (Pro) ---------- */
   async function csvExport() {
+    if (!isPro()) return { ok: false, error: 'CSV export is a Pro feature. Upgrade to Pro to export your journal.' };
     const lines = ['date,bed,wake,duration_hours,quality,note'];
     for (const e of (await listSleeps()).slice().sort((a, b) => String(a.dateISO).localeCompare(String(b.dateISO)))) {
       lines.push([e.dateISO, e.bedTime, e.wakeTime, String(hoursBetween(e.bedTime, e.wakeTime)), String(parseInt(e.quality, 10) || 0), e.note || ''].map((v) => '"' + String(v).replace(/"/g, '""') + '"').join(','));
@@ -201,7 +202,7 @@ export function makeSleeplog(config, ctx) {
     });
     q('[data-x="exp"]').addEventListener('click', async () => {
       const r = await api.csvExport();
-      q('[data-x="notice"]').textContent = 'Exported ' + r.count + ' entries to ' + r.file + '.';
+      q('[data-x="notice"]').textContent = r.ok ? 'Exported ' + r.count + ' entries to ' + r.file + '.' : r.error;
     });
 
     await renderJournal();
